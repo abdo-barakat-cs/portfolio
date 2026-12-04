@@ -180,17 +180,17 @@ section{padding:72px 0}
 .lamp-card b{display:block;font-size:12px;margin-bottom:6px;color:#e6edf3}
 .lamp-card .field{height:7px;border-radius:3px;background:#21262d;margin-bottom:6px}
 .lamp-card .go{height:14px;border-radius:3px;background:#238636}
-/* Boeing visual */
-.v-film{background:#0d1117;display:flex;align-items:center;justify-content:center;gap:16px}
-.phone-frame{width:104px;height:186px;border:1px solid #30363d;border-radius:6px;background:#161b22;position:relative;overflow:hidden;flex:none}
-.phone-frame svg{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);width:78px;color:#c9d1d9}
-.phone-frame .cap{position:absolute;left:8px;right:8px;bottom:10px;text-align:center}
-.phone-frame .cap b{display:block;color:#e6edf3;font-size:11px;line-height:1.3}
-.phone-frame .cap span{color:#7d8590;font-size:9.5px}
-.film-meta{color:#c9d1d9;font-size:12.5px;display:grid;gap:8px}
-.film-meta b{color:#e6edf3;font-size:20px}
-.film-meta .row{display:flex;gap:7px;flex-wrap:wrap}
-.film-meta .pill{border:1px solid #30363d;border-radius:999px;padding:3px 10px;font-size:11.5px}
+/* Lost and Found visual */
+.v-lost{background:#0d1117;padding:14px}
+.lost-win{background:#161b22;border:1px solid #30363d;border-radius:6px;height:100%;padding:11px 13px;font-size:11.5px;color:#e6edf3;overflow:hidden}
+.lost-win .bar{display:flex;align-items:center;gap:6px;margin-bottom:10px}
+.lost-win .bar i{width:9px;height:9px;border-radius:50%;flex:none}
+.lost-win .bar b{font-size:12px;margin-left:4px}
+.lost-search{height:16px;border:1px solid #30363d;border-radius:4px;background:#0d1117;margin-bottom:8px}
+.lost-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid #21262d;color:#c9d1d9;white-space:nowrap;overflow:hidden}
+.lost-row:last-child{border-bottom:0}
+.lost-pill{border:1px solid #30363d;border-radius:999px;padding:1px 8px;font-size:10px;color:#3fb950;flex:none}
+.lost-pill.wait{color:#d29922}
 .card-body{padding:20px;display:flex;flex-direction:column;gap:9px;flex:1}
 .card-body h3{margin:0;font-size:18.5px;font-weight:600;line-height:1.3}
 .card-meta{font-size:13px;color:var(--muted);font-weight:500;font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace}
@@ -470,7 +470,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;background:var(--bg-
         <h1 class="hero-title" aria-label="Abdelrahman Barakat."><span aria-hidden="true"><span class="h-letter" style="--i:0">A</span><span class="h-letter" style="--i:1">b</span><span class="h-letter" style="--i:2">d</span><span class="h-letter" style="--i:3">e</span><span class="h-letter" style="--i:4">l</span><span class="h-letter" style="--i:5">r</span><span class="h-letter" style="--i:6">a</span><span class="h-letter" style="--i:7">h</span><span class="h-letter" style="--i:8">m</span><span class="h-letter" style="--i:9">a</span><span class="h-letter" style="--i:10">n</span><br /><span class="h-letter" style="--i:11">B</span><span class="h-letter" style="--i:12">a</span><span class="h-letter" style="--i:13">r</span><span class="h-letter" style="--i:14">a</span><span class="h-letter" style="--i:15">k</span><span class="h-letter" style="--i:16">a</span><span class="h-letter" style="--i:17">t</span><em class="h-letter" style="--i:18">.</em></span></h1>
         <p class="hero-role"><span class="tw-prefix">I am</span><span id="typewriter" aria-label="Applied AI Engineer, AI Response Evaluation, Data Annotation, Python Developer">Applied AI Engineer</span><span class="type-cursor" aria-hidden="true"></span></p>
         <noscript><p class="hero-role" style="margin-top:2px">Applied AI Engineer · AI Evaluation · Python</p></noscript>
-        <p class="hero-sub">Computer Science student at Alamein International University, working in <b>AI response evaluation</b> and <b>data annotation</b>, and building software with Python and Java — from a university gradebook system to interactive front-end experiments and a cinematic documentary intro.</p>
+        <p class="hero-sub">Computer Science student at Alamein International University, working in <b>AI response evaluation</b> and <b>data annotation</b>, and building software with Python and Java — from a university gradebook system to a campus lost and found app and interactive front-end experiments.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#projects">View projects
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -507,7 +507,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;background:var(--bg-
           </div>
           <div class="id-row">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-            <span><b>Also creating</b> — video editing &amp; documentary storytelling</span>
+            <span><b>Latest build</b> — Campus Lost and Found System · Java 11, Swing &amp; SQLite</span>
           </div>
         </div>
         <a class="btn btn-amber" href="https://www.linkedin.com/in/abdelrahman-barakat-b1744a39b/" target="_blank" rel="noopener">
@@ -587,13 +587,12 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;background:var(--bg-
     <div class="wrap">
       <div class="sec-head reveal">
         <h2 id="proj-h">Featured <em>projects</em></h2>
-        <p>Three projects across software, front-end design, and film — each one described with the numbers that are actually in it: duration, scope, and format. Open a case study for the full story.</p>
+        <p>Three projects across software and front-end design — each one described with the numbers that are actually in it: scope, stack, and structure. Open a case study for the full story.</p>
       </div>
       <div class="filters reveal" role="group" aria-label="Filter projects">
         <button class="chip-btn" data-filter="all" aria-pressed="true">All projects</button>
         <button class="chip-btn" data-filter="software" aria-pressed="false">Software</button>
         <button class="chip-btn" data-filter="frontend" aria-pressed="false">Front-End</button>
-        <button class="chip-btn" data-filter="media" aria-pressed="false">Media</button>
       </div>
       <div class="proj-grid" id="projGrid"></div>
       <noscript><p style="color:var(--muted);margin-top:16px">Projects are loaded from the single data source in this page — enable JavaScript to see them, or open the CV view for the full list.</p></noscript>
@@ -612,7 +611,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;background:var(--bg-
         </figure>
         <p>I'm a <b>Computer Science student at Alamein International University</b> and an <b>Applied AI Engineer</b> whose day-to-day work sits where language, data, and models meet: <b>evaluating AI responses</b> and <b>annotating data</b> so systems learn to answer better.</p>
         <p>At university I'm building the fundamentals properly — programming in <b>Python and Java</b>, structuring records and logic in projects like the University Gradebook System, and picking up <b>R</b> for data work along the way.</p>
-        <p>Outside the coursework, I design for the web — the Interactive Lamp Login Page was my playground for front-end design and visual effects — and I tell stories on film, most recently a cinematic Arabic documentary intro on the Boeing 737 MAX. Right now I'm also learning <b>vibe coding</b>: building real things faster by directing AI tools well.</p>
+        <p>Outside the coursework, I design for the web — the Interactive Lamp Login Page was my playground for front-end design and visual effects — and I build desktop software too, most recently the Campus Lost and Found System in Java, with a Swing interface and an SQLite database. Right now I'm also learning <b>vibe coding</b>: building real things faster by directing AI tools well.</p>
         <div class="cert">
           <span class="cert-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13l1.5 8-5-3-5 3 1.5-8"/></svg></span>
           <div><b>Physics 102 — Electric Charges and Fields</b><span>Certificate · Rice University</span></div>
@@ -631,9 +630,9 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;background:var(--bg-
             <p>Designed and developed an interactive lamp-themed login page with HTML, CSS, and JavaScript, focused on front-end design and visual effects.</p>
           </div>
           <div class="tl-item">
-            <span class="when">VIDEO PROJECT</span>
-            <h3>Boeing 737 MAX — Documentary Intro</h3>
-            <p>Created a 31-second cinematic Arabic documentary introduction for YouTube — vertical 9:16, five scenes, edited and structured as a complete short story.</p>
+            <span class="when">JAVA PROJECT</span>
+            <h3>Campus Lost and Found System</h3>
+            <p>Built a Java 11 desktop app with a Swing GUI and SQLite database for managing campus lost and found — hand-built BST, queue, linked lists, and merge sort underneath.</p>
           </div>
           <div class="tl-item">
             <span class="when">CERTIFICATE</span>
@@ -862,7 +861,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;background:var(--bg-
       linkedinLabel: "linkedin.com/in/abdelrahman-barakat-b1744a39b",
       github: "https://github.com/abdo-barakat-cs",
       githubLabel: "github.com/abdo-barakat-cs",
-      summary: "Computer Science student at Alamein International University and Applied AI Engineer working in AI response evaluation and data annotation. Builds software with Python and Java — from a university gradebook system to interactive front-end experiments and a cinematic documentary intro.",
+      summary: "Computer Science student at Alamein International University and Applied AI Engineer working in AI response evaluation and data annotation. Builds software with Python and Java — from a university gradebook system to a campus lost and found system and interactive front-end experiments.",
       certificate: { title: "Physics 102 — Electric Charges and Fields", issuer: "Rice University" }
     },
     projects: [
@@ -917,27 +916,29 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;background:var(--bg-
         ]
       },
       {
-        id: "boeing", cat: "media", tag: "Media · Documentary", visual: "film",
-        title: "Boeing 737 MAX — Documentary Intro",
-        period: "Video Project", org: "YouTube",
-        meta: ["Video Project", "31 Seconds", "9:16 Vertical", "Five Scenes", "Arabic · YouTube"],
-        description: "A 31-second cinematic Arabic YouTube documentary introduction in vertical 9:16, telling the story of the Boeing 737 MAX across five scenes.",
-        stack: ["Video Editing", "Storytelling", "9:16 Film"],
+        id: "lostfound", cat: "software", tag: "Software · Java", visual: "lost",
+        github: "https://github.com/abdo-barakat-cs/LostFoundLinkedList",
+        title: "Campus Lost and Found System",
+        period: "Java 11 · Swing + SQLite", org: "Alamein International University",
+        meta: ["Java 11", "Swing GUI", "SQLite", "Maven", "Desktop Application"],
+        description: "A Java 11 desktop application with a Swing GUI and SQLite database for managing lost and found items on campus — add and browse items, search, file missing reports, and handle claims oldest-first.",
+        stack: ["Java 11", "Swing", "SQLite", "Data Structures"],
         metrics: [
-          { value: "31s", label: "total runtime" },
-          { value: "5", label: "scenes" },
-          { value: "9:16", label: "vertical format — Arabic, for YouTube" }
+          { value: "15", label: "Java source files" },
+          { value: "4", label: "SQLite tables — items, reports, claims, history" },
+          { value: "4", label: "hand-built structures — BST, queue, lists, sort" }
         ],
-        overview: "A 31-second cinematic Arabic documentary introduction for YouTube, telling the story of the Boeing 737 MAX. Cut in vertical 9:16 across five scenes, it's a complete piece of short-form storytelling — pacing, structure, and mood compressed into half a minute.",
+        overview: "A desktop application for running a campus lost and found desk, built with Java 11, a Swing GUI, and an SQLite database. Staff can add and browse found items, search them by ID, category, date, or location, file missing-item reports, and process claims in FIFO order — first come, first served — with reports ordered from oldest to newest. Under the interface, the data structures are built by hand: a binary search tree, a queue, linked lists, and merge sort.",
         points: [
-          "<b>31 seconds, five scenes</b> — a full documentary arc in short-form length.",
-          "<b>Vertical 9:16</b>, composed and edited for phone-first viewing on YouTube.",
-          "<b>In Arabic</b>, written and structured as a cinematic introduction to the 737 MAX story."
+          "<b>Items, reports, and claims in one system</b> — add and view found items, file missing reports, and match claims against what's on the shelf.",
+          "<b>Search four ways</b> — by ID, category, date, or location, backed by a hand-built binary search tree.",
+          "<b>FIFO claims</b> — a hand-built queue processes claims oldest-first, and reports are ordered oldest to newest with merge sort.",
+          "<b>Stored in SQLite</b> across four tables — items, missing_reports, claims, and history — and runs with JDK 11+ and Maven via run.bat on Windows or ./run.sh."
         ],
         gallery: [
-          {label:"The Format", title:"Vertical 9:16, phone-first", text:"Every frame was composed for a phone screen — tall framing, bold on-screen text, and subjects that read instantly at small sizes."},
-          {label:"The Structure", title:"Five scenes, one arc", text:"The intro moves through five scenes that build the story of the Boeing 737 MAX in sequence — hook, context, and tension in 31 seconds."},
-          {label:"The Craft", title:"Editing as storytelling", text:"Cuts, pacing, and sound work together so the introduction feels cinematic rather than informational — a trailer for a story worth hearing."}
+          {label:"The Desk", title:"Adding and browsing found items", text:"Found items are recorded and listed in the Swing interface, each one stored in the SQLite items table so nothing depends on the app staying open."},
+          {label:"The Search", title:"Find it by ID, category, date, or place", text:"A lost item is only useful if it can be found again — search covers ID, category, date, and location, with a hand-built BST doing the lookup work."},
+          {label:"The Claims", title:"Claims in FIFO order, reports oldest first", text:"Claims wait in a hand-built queue and are handled first-come, first-served, while reports are sorted from oldest to newest with a hand-written merge sort."}
         ]
       }
     ],
@@ -949,7 +950,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;background:var(--bg-
     timeline: [
       { when: "2025 — Present", title: "Computer Science — Alamein International University", text: "Studying Computer Science, with coursework projects including the Java-based University Gradebook System for managing student academic records." },
       { when: "Oct — Dec 2025", title: "Interactive Lamp Login Page", text: "Designed and developed an interactive lamp-themed login page with HTML, CSS, and JavaScript, focused on front-end design and visual effects." },
-      { when: "Video Project", title: "Boeing 737 MAX — Documentary Intro", text: "Created a 31-second cinematic Arabic documentary introduction for YouTube — vertical 9:16, five scenes, edited and structured as a complete short story." },
+      { when: "Java Project", title: "Campus Lost and Found System", text: "Built a Java 11 desktop application with a Swing GUI and SQLite database for managing campus lost and found items, with hand-built BST, queue, linked list, and merge sort data structures." },
       { when: "Certificate", title: "Physics 102 — Rice University", text: "Completed Physics 102: Electric Charges and Fields, offered by Rice University." },
       { when: "Now", title: "AI Evaluation & Vibe Coding", text: "Working in AI response evaluation and data annotation, and currently learning vibe coding to prototype and ship ideas faster." }
     ]
@@ -1106,7 +1107,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;background:var(--bg-
     if(kind === "lamp"){
       return '<div class="visual v-lamp"><div class="lamp-scene"><div class="lamp-cord" style="height:70px"></div><div class="lamp-bulb" style="top:66px"></div><div class="lamp-card" style="bottom:22px;width:170px"><b>Welcome</b><div class="field"></div><div class="field"></div><div class="go"></div></div></div></div>';
     }
-    return '<div class="visual v-film"><div class="phone-frame" style="height:220px;width:124px"><div class="sky"></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" style="position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);width:92px;color:#e8eef6"><path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg><div class="cap"><b>Boeing 737 MAX</b><span>Documentary intro</span></div></div><div class="film-meta"><b>0:31</b><span>Five scenes</span><div class="row"><span class="pill">9:16 Vertical</span><span class="pill">Arabic</span></div></div></div>';
+    return '<div class="visual v-lost"><div class="lost-win"><div class="bar"><i style="background:#f85149"></i><i style="background:#d29922"></i><i style="background:#3fb950"></i><b>Campus Lost &amp; Found</b></div><div class="lost-search"></div><div class="lost-row"><span>Wallet — Library desk</span><span class="lost-pill">Found</span></div><div class="lost-row"><span>Keys — Hall B</span><span class="lost-pill wait">Claim pending</span></div><div class="lost-row"><span>ID card — Cafeteria</span><span class="lost-pill">Found</span></div></div></div>';
   }
 
   function setGallery(c, idx){
@@ -1316,8 +1317,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;background:var(--bg-
       "Data Annotation",
       "Python Developer",
       "Java Developer",
-      "CS Student @ Alamein University",
-      "Documentary Storyteller"
+      "CS Student @ Alamein University"
     ];
     if(reduceMotion){
       el.textContent = phrases[0];
@@ -1472,7 +1472,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;background:var(--bg-
     {group:"Go to", title:"Home — top of the page", hint:"Section", kw:"home top hero start", run:function(){ scrollToId("top"); }},
     {group:"Go to", title:"Now — what I'm working on", hint:"Section", kw:"now current working gradebook vibe", run:function(){ scrollToId("now"); }},
     {group:"Go to", title:"Terminal — try it live", hint:"Section", kw:"terminal console bash cli commands", run:function(){ scrollToId("terminal"); setTimeout(function(){ var i=document.getElementById("termInput"); if(i) i.focus({preventScroll:true}); }, 450); }},
-    {group:"Go to", title:"Projects", hint:"Section", kw:"projects work portfolio gradebook lamp boeing", run:function(){ scrollToId("projects"); }},
+    {group:"Go to", title:"Projects", hint:"Section", kw:"projects work portfolio gradebook lamp lost found", run:function(){ scrollToId("projects"); }},
     {group:"Go to", title:"About me", hint:"Section", kw:"about bio journey timeline", run:function(){ scrollToId("about"); }},
     {group:"Go to", title:"Skills & expertise", hint:"Section", kw:"skills expertise tools python java", run:function(){ scrollToId("skills"); }},
     {group:"Go to", title:"Contact", hint:"Section", kw:"contact message talk email form", run:function(){ scrollToId("contact"); }},
@@ -1483,7 +1483,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;background:var(--bg-
     {group:"Actions", title:"Back to top", hint:"Scroll", kw:"top back scroll up", run:function(){ window.scrollTo({top:0}); }},
     {group:"Case studies", title:"University Gradebook System", hint:"Java · Sep 2025 — Present", kw:"gradebook java console case study project", run:function(){ openCaseStudy("gradebook"); }},
     {group:"Case studies", title:"Interactive Lamp Login Page", hint:"Front-End · Oct — Dec 2025", kw:"lamp login frontend case study project", run:function(){ openCaseStudy("lamp"); }},
-    {group:"Case studies", title:"Boeing 737 MAX — Documentary Intro", hint:"Media · 31 seconds · 9:16", kw:"boeing documentary film video case study project", run:function(){ openCaseStudy("boeing"); }}
+    {group:"Case studies", title:"Campus Lost and Found System", hint:"Java 11 · Swing · SQLite", kw:"lost found campus java swing sqlite case study project", run:function(){ openCaseStudy("lostfound"); }}
   ];
 
   function renderPalette(){
@@ -1598,7 +1598,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px;background:var(--bg-
       tLine('<span class="accent">Featured projects</span>');
       tLine('  1. <span class="ok">University Gradebook System</span> <span class="dim">— Java · Sep 2025 — Present</span>');
       tLine('  2. <span class="ok">Interactive Lamp Login Page</span> <span class="dim">— HTML · CSS · JavaScript · Oct — Dec 2025</span>');
-      tLine('  3. <span class="ok">Boeing 737 MAX — Documentary Intro</span> <span class="dim">— 31s · 5 scenes · 9:16 · Arabic</span>');
+      tLine('  3. <span class="ok">Campus Lost and Found System</span> <span class="dim">— Java 11 · Swing · SQLite</span>');
       tLine('<span class="dim">Scroll to Projects — or press Ctrl+K and pick a case study — for the full story.</span>');
     }
     else if(head === "skills"){
