@@ -4,7 +4,7 @@ My personal portfolio website: projects, skills, and contact — in a calm GitHu
 
 ## 🌐 Live site
 
-[https://muse.ai/s/portfolio-tu7ahx0cbxnwxx/VD58_Ljk46Sg6x3sRfkwSw9MSN_EmmCchrrZAzwo1gM](https://muse.ai/s/portfolio-tu7ahx0cbxnwxx/VD58_Ljk46Sg6x3sRfkwSw9MSN_EmmCchrrZAzwo1gM)
+[https://abdo-barakat-cs.github.io/portfolio/](https://abdo-barakat-cs.github.io/portfolio/)
 
 ## ✨ What's inside
 
