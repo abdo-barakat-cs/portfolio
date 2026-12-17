@@ -171,15 +171,6 @@ section{padding:72px 0}
 .term .bar{display:flex;gap:6px;margin-bottom:9px}
 .term .bar i{width:9px;height:9px;border-radius:50%}
 .term .c1{color:#79c0ff}.term .c2{color:#d29922}.term .c3{color:#3fb950}.term .dim{color:#7d8590}
-/* Lamp visual */
-.v-lamp{background:#161b22;display:grid;place-items:end center}
-.lamp-scene{position:relative;width:100%;height:100%}
-.lamp-cord{position:absolute;left:50%;top:0;width:2px;height:56px;background:#30363d}
-.lamp-bulb{position:absolute;left:50%;top:52px;transform:translateX(-50%);width:24px;height:24px;border-radius:50%;background:#d29922;border:1px solid #30363d}
-.lamp-card{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);width:148px;background:#0d1117;border:1px solid #30363d;border-radius:6px;padding:10px 12px;color:#c9d1d9;font-size:10.5px}
-.lamp-card b{display:block;font-size:12px;margin-bottom:6px;color:#e6edf3}
-.lamp-card .field{height:7px;border-radius:3px;background:#21262d;margin-bottom:6px}
-.lamp-card .go{height:14px;border-radius:3px;background:#238636}
 /* Lost and Found visual */
 .v-lost{background:#0d1117;padding:14px}
 .lost-win{background:#161b22;border:1px solid #30363d;border-radius:6px;height:100%;padding:11px 13px;font-size:11.5px;color:#e6edf3;overflow:hidden}
@@ -813,12 +804,11 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
     <div class="wrap">
       <div class="sec-head reveal">
         <h2 id="proj-h">Featured <em>projects</em></h2>
-        <p>Four projects from my studies — each one described with the numbers that are actually in it: scope, stack, and structure. Open a case study for the full story.</p>
+        <p>Three projects from my studies — each one described with the numbers that are actually in it: scope, stack, and structure. Open a case study for the full story.</p>
       </div>
       <div class="filters reveal" role="group" aria-label="Filter projects">
         <button class="chip-btn" data-filter="all" aria-pressed="true">All projects</button>
         <button class="chip-btn" data-filter="software" aria-pressed="false">Software</button>
-        <button class="chip-btn" data-filter="frontend" aria-pressed="false">Front-End</button>
       </div>
       <div class="proj-grid" id="projGrid"></div>
       <noscript><p style="color:var(--muted);margin-top:16px">Projects are loaded from the single data source in this page — enable JavaScript to see them, or open the CV view for the full list.</p></noscript>
@@ -837,7 +827,7 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
         </figure>
         <p>I'm a <b>Computer Science student at Alamein International University</b> interested in <b>Artificial Intelligence</b>. What I know so far comes from my <b>certificates and my projects</b>: <b>learning programming</b> and <b>building real things</b> with Python and Java.</p>
         <p>At university I'm building the fundamentals properly — programming in <b>Python and Java</b>, structuring records and logic in projects like the University Gradebook System.</p>
-        <p>Outside the coursework, I design for the web — the Interactive Lamp Login Page was my playground for front-end design and visual effects — and I build desktop software too, most recently the Campus Lost and Found System in Java, with a Swing interface and an SQLite database. Right now I'm also learning <b>vibe coding</b>: building real things faster by directing AI tools well.</p>
+        <p>I also build desktop software, most recently the Campus Lost and Found System in Java, with a Swing interface and an SQLite database. Right now I'm also learning <b>vibe coding</b>: building real things faster by directing AI tools well.</p>
         <div class="cert">
           <span class="cert-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13l1.5 8-5-3-5 3 1.5-8"/></svg></span>
           <div><b>Physics 102 — Electric Charges and Fields</b><span>Certificate · Rice University</span></div>
@@ -849,11 +839,6 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
             <span class="when">2025 — PRESENT</span>
             <h3>Computer Science — Alamein International University</h3>
             <p>Studying Computer Science, with coursework projects including the Java-based University Gradebook System for managing student academic records.</p>
-          </div>
-          <div class="tl-item">
-            <span class="when">OCT — DEC 2025</span>
-            <h3>Interactive Lamp Login Page</h3>
-            <p>Designed and developed an interactive lamp-themed login page with HTML, CSS, and JavaScript, focused on front-end design and visual effects.</p>
           </div>
           <div class="tl-item">
             <span class="when">JAVA PROJECT</span>
@@ -1080,7 +1065,7 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
       linkedinLabel: "linkedin.com/in/abdelrahman-barakat-b1744a39b",
       github: "https://github.com/abdo-barakat-cs",
       githubLabel: "github.com/abdo-barakat-cs",
-      summary: "Computer Science student at Alamein International University, interested in Artificial Intelligence. Builds software with Python and Java — from a university gradebook system to a campus lost and found system and interactive front-end experiments.",
+      summary: "Computer Science student at Alamein International University, interested in Artificial Intelligence. Builds software with Python and Java — from a university gradebook system to a campus lost and found system.",
       certificate: { title: "Physics 102 — Electric Charges and Fields", issuer: "Rice University" }
     },
     projects: [
@@ -1136,31 +1121,6 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
         ]
       },
       {
-        id: "lamp", cat: "frontend", tag: "Front-End · Web", visual: "lamp",
-        github: "https://github.com/abdo-barakat-cs/interactive-lamp-login",
-        title: "Interactive Lamp Login Page",
-        period: "Oct 2025 — Dec 2025", org: "Front-End Project",
-        meta: ["Oct 2025 — Dec 2025", "HTML", "CSS", "JavaScript", "Front-End Design"],
-        description: "An interactive lamp-themed login page built with HTML, CSS, and JavaScript, focused on front-end design and visual effects.",
-        stack: ["HTML", "CSS", "JavaScript", "Visual Effects"],
-        metrics: [
-          { value: "3", label: "months — Oct to Dec 2025" },
-          { value: "3", label: "technologies — HTML, CSS, JavaScript" },
-          { value: "1", label: "interactive login page" }
-        ],
-        overview: "A login page with a twist: an interactive lamp is the centrepiece of the design. Designed and developed with HTML, CSS, and JavaScript, the project focuses on front-end design and visual effects — how lighting, mood, and small interactions can turn a routine screen into an experience.",
-        points: [
-          "<b>Interactive lamp theme</b> — the lamp and its light drive the look and feel of the page.",
-          "<b>Built with HTML, CSS, and JavaScript</b> — no frameworks, just the fundamentals used well.",
-          "<b>Focused on front-end design and visual effects</b>, from layout to atmosphere."
-        ],
-        gallery: [
-          {label:"The Lamp", title:"Light as the interface's centrepiece", text:"The hanging lamp and its warm glow set the scene — the login card sits in the pool of light beneath it."},
-          {label:"The Design", title:"Front-end design, detail first", text:"Typography, spacing, and a dark, focused palette make a simple form feel deliberate and calm."},
-          {label:"The Effects", title:"Visual effects with plain JavaScript", text:"Interactivity is hand-built in vanilla JavaScript — proof that strong effects come from understanding the basics, not from libraries."}
-        ]
-      },
-      {
         id: "lostfound", cat: "software", tag: "Software · Java", visual: "lost",
         github: "https://github.com/abdo-barakat-cs/LostFoundLinkedList",
         title: "Campus Lost and Found System",
@@ -1194,7 +1154,6 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
     ],
     timeline: [
       { when: "2025 — Present", title: "Computer Science — Alamein International University", text: "Studying Computer Science, with coursework projects including the Java-based University Gradebook System for managing student academic records." },
-      { when: "Oct — Dec 2025", title: "Interactive Lamp Login Page", text: "Designed and developed an interactive lamp-themed login page with HTML, CSS, and JavaScript, focused on front-end design and visual effects." },
       { when: "Java Project", title: "Campus Lost and Found System", text: "Built a Java 11 desktop application with a Swing GUI and SQLite database for managing campus lost and found items, with hand-built BST, queue, linked list, and merge sort data structures." },
       { when: "Certificate", title: "Physics 102 — Rice University", text: "Completed Physics 102: Electric Charges and Fields, offered by Rice University." },
       { when: "Now", title: "Certificates & Vibe Coding", text: "Learning through certificates — Python, data structures, OOP, statistics — and currently learning vibe coding to prototype and ship ideas faster." }
@@ -1366,9 +1325,6 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
     }
     if(kind === "term"){
       return '<div class="visual v-term"><div class="term"><div class="bar"><i style="background:#f85149"></i><i style="background:#d29922"></i><i style="background:#3fb950"></i></div><div><span class="c1">$</span> java GradebookSystem</div><div class="c2">== University Gradebook ==</div><div>1. Add student record</div><div>2. View academic records</div><div>3. Manage grades</div><div><span class="c3">✓</span> Record saved successfully</div></div></div>';
-    }
-    if(kind === "lamp"){
-      return '<div class="visual v-lamp"><div class="lamp-scene"><div class="lamp-cord" style="height:70px"></div><div class="lamp-bulb" style="top:66px"></div><div class="lamp-card" style="bottom:22px;width:170px"><b>Welcome</b><div class="field"></div><div class="field"></div><div class="go"></div></div></div></div>';
     }
     return '<div class="visual v-lost"><div class="lost-win"><div class="bar"><i style="background:#f85149"></i><i style="background:#d29922"></i><i style="background:#3fb950"></i><b>Campus Lost &amp; Found</b></div><div class="lost-search"></div><div class="lost-row"><span>Wallet — Library desk</span><span class="lost-pill">Found</span></div><div class="lost-row"><span>Keys — Hall B</span><span class="lost-pill wait">Claim pending</span></div><div class="lost-row"><span>ID card — Cafeteria</span><span class="lost-pill">Found</span></div></div></div>';
   }
@@ -1737,7 +1693,7 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
     {group:"Go to", title:"What I am learning and building", hint:"Section", kw:"what i do learning building python java algorithms", run:function(){ scrollToId("work"); }},
     {group:"Go to", title:"The Lab — AI demos, live", hint:"Section", kw:"lab demos grid search astar ucs robodliver", run:function(){ scrollToId("lab"); }},
     {group:"Go to", title:"Terminal — try it live", hint:"Section", kw:"terminal console bash cli commands", run:function(){ scrollToId("terminal"); setTimeout(function(){ var i=document.getElementById("termInput"); if(i) i.focus({preventScroll:true}); }, 450); }},
-    {group:"Go to", title:"Projects", hint:"Section", kw:"projects work portfolio gradebook lamp lost found", run:function(){ scrollToId("projects"); }},
+    {group:"Go to", title:"Projects", hint:"Section", kw:"projects work portfolio gradebook lost found", run:function(){ scrollToId("projects"); }},
     {group:"Go to", title:"About me", hint:"Section", kw:"about bio journey timeline", run:function(){ scrollToId("about"); }},
     {group:"Go to", title:"Skills & expertise", hint:"Section", kw:"skills expertise tools python java", run:function(){ scrollToId("skills"); }},
     {group:"Go to", title:"Contact", hint:"Section", kw:"contact message talk email form", run:function(){ scrollToId("contact"); }},
@@ -1748,7 +1704,6 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
     {group:"Actions", title:"Back to top", hint:"Scroll", kw:"top back scroll up", run:function(){ window.scrollTo({top:0}); }},
     {group:"Case studies", title:"RoboDliver — Robot Route Planner", hint:"Python · UCS · A* · In progress", kw:"robodliver robot route planner python ucs astar search case study project", run:function(){ openCaseStudy("robodliver"); }},
     {group:"Case studies", title:"University Gradebook System", hint:"Java · Sep 2025 — Present", kw:"gradebook java console case study project", run:function(){ openCaseStudy("gradebook"); }},
-    {group:"Case studies", title:"Interactive Lamp Login Page", hint:"Front-End · Oct — Dec 2025", kw:"lamp login frontend case study project", run:function(){ openCaseStudy("lamp"); }},
     {group:"Case studies", title:"Campus Lost and Found System", hint:"Java 11 · Swing · SQLite", kw:"lost found campus java swing sqlite case study project", run:function(){ openCaseStudy("lostfound"); }}
   ];
 
@@ -1865,8 +1820,7 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
       tLine('<span class="accent">Featured projects</span>');
       tLine('  1. <span class="ok">RoboDliver — Robot Route Planner</span> <span class="dim">— Python · UCS · A* · In progress</span>');
       tLine('  2. <span class="ok">University Gradebook System</span> <span class="dim">— Java · Sep 2025 — Present</span>');
-      tLine('  3. <span class="ok">Interactive Lamp Login Page</span> <span class="dim">— HTML · CSS · JavaScript · Oct — Dec 2025</span>');
-      tLine('  4. <span class="ok">Campus Lost and Found System</span> <span class="dim">— Java 11 · Swing · SQLite</span>');
+      tLine('  3. <span class="ok">Campus Lost and Found System</span> <span class="dim">— Java 11 · Swing · SQLite</span>');
       tLine('<span class="dim">Scroll to Projects — or press Ctrl+K and pick a case study — for the full story.</span>');
     }
     else if(head === "lab"){
