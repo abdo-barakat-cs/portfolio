@@ -1071,9 +1071,9 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
     projects: [
       {
         id: "robodliver", cat: "software", tag: "AI · Python", visual: "grid",
-        github: "https://github.com/abdo-barakat-cs",
+        github: "https://github.com/abdo-barakat-cs/robodliver", live: "https://abdo-barakat-cs.github.io/robodliver/",
         title: "RoboDliver — Robot Route Planner",
-        period: "In progress", org: "AIE111 · Team The Wolves",
+        period: "Completed", org: "AIE111 · Team The Wolves",
         meta: ["Python", "UCS", "A* Search", "10×10 Grid", "Team Project — The Wolves"],
         description: "A delivery-robot route planner in Python: on a fixed 10×10 grid with walls and slow terrain, it finds the route with Uniform Cost Search and A* and compares the two head to head.",
         stack: ["Python", "UCS", "A*", "Search Algorithms"],
@@ -1272,7 +1272,7 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
         + '<div class="metrics" aria-label="Project in numbers">' + metricsHTML(pr.metrics) + '</div>'
         + '<div class="stack">' + pr.stack.map(function(s){ return '<span>' + s + '</span>'; }).join("") + '</div>'
         + '</div>'
-        + '<div class="card-foot" style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><button class="link-btn" data-case="' + pr.id + '">Read case study <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>' + (pr.github ? '<a class="link-btn" href="' + pr.github + '" target="_blank" rel="noopener">GitHub <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>' : '') + '</div>'
+        + '<div class="card-foot" style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><button class="link-btn" data-case="' + pr.id + '">Read case study <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>' + (pr.live ? '<a class="link-btn" href="' + pr.live + '" target="_blank" rel="noopener">Live demo</a>' : '') + (pr.github ? '<a class="link-btn" href="' + pr.github + '" target="_blank" rel="noopener">GitHub <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>' : '') + '</div>'
         + '</article>';
     }).join("");
     if(typeof revealObs !== "undefined"){
@@ -1702,7 +1702,7 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
     {group:"Actions", title:"Open LinkedIn profile", hint:"External", kw:"linkedin open profile visit external", run:function(){ window.open(LINKEDIN, "_blank", "noopener"); }},
     {group:"Actions", title:"Toggle theme — light / dark", hint:"Theme", kw:"theme dark light mode toggle appearance", run:function(){ toggleTheme(); }},
     {group:"Actions", title:"Back to top", hint:"Scroll", kw:"top back scroll up", run:function(){ window.scrollTo({top:0}); }},
-    {group:"Case studies", title:"RoboDliver — Robot Route Planner", hint:"Python · UCS · A* · In progress", kw:"robodliver robot route planner python ucs astar search case study project", run:function(){ openCaseStudy("robodliver"); }},
+    {group:"Case studies", title:"RoboDliver — Robot Route Planner", hint:"Python · UCS · A* · Live demo", kw:"robodliver robot route planner python ucs astar search case study project", run:function(){ openCaseStudy("robodliver"); }},
     {group:"Case studies", title:"University Gradebook System", hint:"Java · Sep 2025 — Present", kw:"gradebook java console case study project", run:function(){ openCaseStudy("gradebook"); }},
     {group:"Case studies", title:"Campus Lost and Found System", hint:"Java 11 · Swing · SQLite", kw:"lost found campus java swing sqlite case study project", run:function(){ openCaseStudy("lostfound"); }}
   ];
@@ -1818,7 +1818,7 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
     }
     else if(head === "projects" || head === "ls"){
       tLine('<span class="accent">Featured projects</span>');
-      tLine('  1. <span class="ok">RoboDliver — Robot Route Planner</span> <span class="dim">— Python · UCS · A* · In progress</span>');
+      tLine('  1. <span class="ok">RoboDliver — Robot Route Planner</span> <span class="dim">— Python · UCS · A* · Live demo</span>');
       tLine('  2. <span class="ok">University Gradebook System</span> <span class="dim">— Java · Sep 2025 — Present</span>');
       tLine('  3. <span class="ok">Campus Lost and Found System</span> <span class="dim">— Java 11 · Swing · SQLite</span>');
       tLine('<span class="dim">Scroll to Projects — or press Ctrl+K and pick a case study — for the full story.</span>');
