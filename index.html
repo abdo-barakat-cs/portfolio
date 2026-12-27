@@ -545,6 +545,26 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
   .role-big .cursor,.type-line .t-caret,.nn-head .live::before,.road .step.now .when::before{animation:none}
   #grid .cell{transition:none}
 }
+
+/* RoboDliver lab card — dispatch sheet (matches live project) */
+.lab-card.dispatch{background:#f7f2e7;color:#1c1a15;border:1px solid #d8cfba;box-shadow:6px 6px 0 rgba(28,26,21,.85)}
+.lab-card.dispatch .lab-card-head h3{color:#1c1a15}
+.lab-card.dispatch .lab-card-head p,.lab-card.dispatch .lab-note{color:#4a463c}
+.lab-card.dispatch .mono{color:#b3372a}
+.dispatch #grid{gap:0;border:2px solid #1c1a15;background:#fdfaf2}
+.dispatch #grid .cell{background:#fdfaf2;border:1px solid #e3dcc8;border-radius:0}
+.dispatch #grid .cell.slow{background:#e8e4c8;border-color:#d8d2ae}
+.dispatch #grid .cell.wall{background:#1c1a15;border-color:#1c1a15;background-image:repeating-linear-gradient(45deg,transparent 0 4px,rgba(247,242,231,.35) 4px 5px)}
+.dispatch #grid .cell.visited{background:#d9e2d0}
+.dispatch #grid .cell.path{background:#f3d9d4;border-color:#b3372a}
+.dispatch #grid .cell.start{background:#1c1a15;border-color:#1c1a15}
+.dispatch #grid .cell.goal{background:#b3372a;border-color:#b3372a}
+.dispatch #grid .cell.start::after{color:#f7f2e7}
+.dispatch #grid .cell.goal::after{color:#fff}
+.dispatch .legend{color:#4a463c}
+.dispatch .lab-stat{background:#fdfaf2;border:1px dashed #b9b09a;color:#1c1a15}
+.dispatch .btn-primary{background:#b3372a;border-color:#b3372a;color:#fff}
+.dispatch .btn-ghost{background:transparent;border-color:#1c1a15;color:#1c1a15}
 </style>
 </head>
 <body>
@@ -675,7 +695,7 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
         <p>Two small demos from my studies, running live in your browser. On the left, the search algorithms from my RoboDliver project. On the right, a thinking exercise: which of two AI answers is actually better?</p>
       </div>
       <div class="lab-grid reveal">
-        <div class="lab-card">
+        <div class="lab-card dispatch">
           <div class="lab-card-head">
             <h3>Route planner <span class="mono">robodliver · grid_search</span></h3>
             <p>A robot crosses a 10×10 grid from <strong>S</strong> to <strong>G</strong>. Walls block a cell; slow terrain costs 3 instead of 1. Run both algorithms and watch how they think. Click any cell to add or remove a wall, then run again.</p>
@@ -683,15 +703,16 @@ h1.name{font-size:clamp(30px,4.6vw,44px);line-height:1.12;margin:0;font-weight:7
           <div class="lab-card-body">
             <div id="grid" role="group" aria-label="10 by 10 search grid"></div>
             <div class="legend">
-              <span><i style="background:#3fb950"></i>start / path</span>
-              <span><i style="background:#58a6ff"></i>goal / explored</span>
-              <span><i style="background:rgba(210,153,34,.18);border:1px solid rgba(210,153,34,.5)"></i>slow · cost 3</span>
-              <span><i style="background:#0d1117;border:1px solid #484f58"></i>wall</span>
+              <span><i style="background:#1c1a15"></i>start</span><span><i style="background:#f3d9d4;border:1px solid #b3372a"></i>path</span>
+              <span><i style="background:#b3372a"></i>goal</span><span><i style="background:#d9e2d0"></i>explored</span>
+              <span><i style="background:#e8e4c8;border:1px solid #b9b09a"></i>slow · cost 3</span>
+              <span><i style="background:#1c1a15"></i>wall</span>
             </div>
             <div class="lab-controls">
               <button class="btn btn-primary btn-sm" id="runAstar" type="button">Run A*</button>
               <button class="btn btn-ghost btn-sm" id="runUcs" type="button">Run UCS</button>
               <button class="btn btn-ghost btn-sm" id="resetGrid" type="button">Reset</button>
+              <a class="btn btn-ghost btn-sm" href="https://abdo-barakat-cs.github.io/robodliver/" target="_blank" rel="noopener">Open full project</a>
             </div>
             <div class="lab-stats">
               <div class="lab-stat">
